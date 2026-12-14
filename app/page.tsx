@@ -58,22 +58,41 @@ const journey = [
   },
 ];
 
-
 const projects = [
   {
     name: "Betazu",
-    category: "Software · AI",
-    description: "AI Productivity Ecosystem",
+    category: "Technology & Product",
+    description: "Building better business systems.",
     link: "https://betazu.com",
   },
   {
     name: "Bangaliana Entertainment",
-    category: "Culture · Film",
-    description: "Bengali Entertainment & Storytelling",
+    category: "Media & Storytelling",
+    description: "Growing Bengali stories and entertainment.",
     link: "https://www.youtube.com/@bangalianaent",
   },
-];
 
+   {
+    name: "SK Manpower Solutions",
+    category: "Digital Marketing",
+    description: "Optimizing Marketing funnels for inbound growth.",
+    link: "https://skmanpower.com",
+  },
+  {
+    name: "Voltrax",
+    category: "Clean Energy & Digital Experience",
+    description: "Bringing clean-energy technology and CRM solutions online.",
+    link: "https://voltrax.vercel.app/",
+  },
+  {
+    name: "Roseland Developers",
+    category: "Real Estate & Digital Marketing",
+    description: "Creating a connected digital presence.",
+    link: "https://roseland-developers.vercel.app",
+  },
+  
+ 
+];
 
 const inputClass = `
 w-full
